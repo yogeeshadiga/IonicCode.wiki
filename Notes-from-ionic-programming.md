@@ -1,5 +1,3 @@
-# Notes from ionic programming 
-
 ## Tools used:
 ### Pluralsight course: https://app.pluralsight.com/player?course=ionic2-angular2-typescript-mobile-apps&author=steve-michelotti&name=ionic2-angular2-typescript-mobile-apps-m4&clip=2&mode=live
 
