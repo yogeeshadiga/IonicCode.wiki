@@ -5,6 +5,10 @@ https://app.pluralsight.com/player?course=ionic2-angular2-typescript-mobile-apps
 
 https://ionicacademy.com/get-started-with-ionic/
 
+https://ionicacademy.com/store-data-inside-ionic/
+
+
+
 ### Generate JSON:
 chrome-extension://lhkmoheomjbkfloacpgllgjcamhihfaj/index.html
 
