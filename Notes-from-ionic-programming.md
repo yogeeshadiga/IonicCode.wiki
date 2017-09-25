@@ -1,5 +1,9 @@
 ## Tools used:
-### Pluralsight course: https://app.pluralsight.com/player?course=ionic2-angular2-typescript-mobile-apps&author=steve-michelotti&name=ionic2-angular2-typescript-mobile-apps-m4&clip=2&mode=live
+
+### Pluralsight course: 
+https://app.pluralsight.com/player?course=ionic2-angular2-typescript-mobile-apps&author=steve-michelotti&name=ionic2-angular2-typescript-mobile-apps-m4&clip=2&mode=live
+
+https://ionicacademy.com/get-started-with-ionic/
 
 ### Generate JSON:
 chrome-extension://lhkmoheomjbkfloacpgllgjcamhihfaj/index.html
