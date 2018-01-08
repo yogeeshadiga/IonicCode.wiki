@@ -7,7 +7,7 @@ Check cordova version:
 Upgrade if required
 `npm install -g cordova@latest`
 
-`cordova platform update android@5.0.0`
+`cordova platform update android@6.3.0`
 
 Install phonegap push notification plugin
 `cordova plugin add phonegap-plugin-push`
